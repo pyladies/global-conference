@@ -15,10 +15,10 @@ and the sprint lead.
 1. **The sprint lead proposes it.** Send the sprint lead to the
    [Sprints guide for sprint project leads](/docs/speakers/sprints_guide#as-sprint-project-lead), which
    walks them through proposing their project on the portal's propose page, choosing **Sprint**
-   as the kind of session. You then need to **accept** the proposal.
+   as the kind of session. You then need to **approve** the proposal.
 2. **You add it directly.** If you already have the sprint lead's name and email address, create
    the sprint yourself and go through the speaker invitation process. Because you invited them,
-   there is nothing to accept: the session is confirmed automatically once they accept your
+   there is nothing to approve: the session is confirmed automatically once they accept your
    invitation.
 
 ## Way 1: the sprint lead proposes it
@@ -50,8 +50,9 @@ Whichever way the sprint came in, once its session is **Confirmed**:
 
    ![The Rooms page in the PyLadiesCon portal](/images/docs/sprints/portal-rooms.png)
 
-   Fill in the room's name (for example, the Discord channel name), the link to the Discord
-   channel and the Discord channel id, then click **Save**.
+   Fill in the room's name (for example, the Discord channel name), choose the **Kind** that
+   matches the Discord channel (for example **Text** for a text channel), then add the link to
+   the Discord channel and the Discord channel id, and click **Save**.
 
    ![The New room form in the PyLadiesCon portal](/images/docs/sprints/portal-new-room.png)
 
@@ -86,9 +87,16 @@ Only one of them needs to propose it or be invited first. To add the others:
 
 1. Open the sprint's session page in the portal.
 2. In the **Presenters** box, under **Add presenter**, pick the person from the list and choose
-   **Add**.
-3. If they are not in the portal yet, choose **New presenter** instead, fill in their details,
-   then invite them to the sprint session.
+   **Add**. If they are not in the portal yet, choose **New presenter** instead and fill in their
+   details.
+3. Send them the invitation to the sprint session. Adding someone does not notify them on its
+   own: they get their email and checklist once they are invited and accept. The exception is
+   someone who already accepted a general invitation to the conference, who is confirmed on the
+   sprint as soon as you add them.
+
+**Required to confirm the session** is ticked by default when you add a presenter. If you add a
+co-lead before the session is confirmed, the session waits until every required lead has
+accepted. Untick it for a co-lead who shouldn't hold up the sprint.
 
 The portal docs on
 [adding the presenter](https://pyladiescon-portal-docs.netlify.app/user/organizer_invite_speakers/#2-add-the-presenter)

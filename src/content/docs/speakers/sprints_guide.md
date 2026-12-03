@@ -69,7 +69,9 @@ Once your project is accepted and scheduled, it will show up on the
 [Sprints page](https://2026.conference.pyladies.com/en/sprints/).
 
 After it appears on the schedule, you can still go back to the portal to make edits, for
-example if you made a typo or need to add more details about your project.
+example to fix a typo in your summary or add more details about your project. Once your sprint
+is scheduled, its title is locked: if the title needs to change, contact us at
+pyladiescon@pyladies.com.
 
 ### What worked very well in the past?
 
