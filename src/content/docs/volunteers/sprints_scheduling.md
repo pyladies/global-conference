@@ -96,7 +96,8 @@ Only one of them needs to propose it or be invited first. To add the others:
 
 **Required to confirm the session** is ticked by default when you add a presenter. If you add a
 co-lead before the session is confirmed, the session waits until every required lead has
-accepted. Untick it for a co-lead who shouldn't hold up the sprint.
+accepted. For a co-lead who shouldn't hold up the sprint, untick **Required to confirm the
+session** in their row on the session page and choose **Save**.
 
 The portal docs on
 [adding the presenter](https://pyladiescon-portal-docs.netlify.app/user/organizer_invite_speakers/#2-add-the-presenter)
