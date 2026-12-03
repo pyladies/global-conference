@@ -1,15 +1,15 @@
 ---
 title: "Sprints Guide"
 meta_title: "Sprints Guide"
-description: "Guide and Resources for Organizers and assistants"
+description: "Guide and Resources for Sprint Project Leads and Attendees"
 draft: false
 weight: 1
 section: "speakers"
 ---
 
-# Sprints guide for PyLadies Conference 2025
+# Sprints guide for PyLadies Conference 2026
 
-## As conference assistant
+## As conference attendee
 
 ### What is a Sprint?
 
@@ -24,7 +24,7 @@ During the conference, we will conduct mentored Sprint sessions where projects
 will be presented. You can then join the specific Discord channel to
 coordinate, work on, or ask questions about particular issues.
 
-### What do I need to do to assist in the Sprint?
+### What do I need to do to join the Sprint?
 
 First, secure your conference ticket, and then attend the mentored Sprint
 session. If your timezone prevents participation synchronously, you can still
@@ -34,43 +34,42 @@ check out the proposed projects and join the Discord channel.
 
 The Sprint will take place after the talks and panels:
 
-* Sunday 7th of December
-* 8am - 11:59pm UTC
+* Monday 7th of December 2026
+* 3pm - 11pm UTC
 
 ### Where can I find the projects in advance?
 
-You can visit [the Sprints page](https://2025.conference.pyladies.com/en/sprints/)
+You can visit [the Sprints page](https://2026.conference.pyladies.com/en/sprints/)
 to see all the projects that are already participating.
 
-## As Sprint Organizer
+## As Sprint Project Lead
 
 ### Open-Source Projects
 
 Anyone can submit a project for the sprints, although sprints are typically
 submitted by project maintainers or frequent contributors.
 
-To submit a project for the sprints, you need to submit a Pull-Request
-to [this year's conference website repository](https://github.com/pyladies/global-conference-2025),
-specifically the
-[sprints.astro](https://github.com/pyladies/global-conference-2025/blob/main/src/pages/en/sprints.astro)
-file.
+To submit a project for the sprints:
 
-And modify the `sprintsData` variable to include your project information,
-like it's shown in the following example:
+1. Go to [portal.pyladies.com/speakers/propose](https://portal.pyladies.com/speakers/propose/).
+   If you don't have an account on the PyLadiesCon portal yet, create one first.
+2. In **What kind of session**, choose **Sprint**, then fill in the details of your project.
 
-```
-const sprintsData = [
-{
-    name: "Project 1",
-    project_url: "https://github.com/myossp/project2",
-    project_doc_url: "https://docs.myossproject.com",
-    description: "This is an example project that will help you contribute to an OSS initiative!",
-    level: "Beginner friendly, some math knowledge",
-    languages: "Python, Rust",
-    maintainers_discord: ["username1", "username2"]
-  },
-];
-```
+That's it!
+
+![The proposal form in the PyLadiesCon portal, with Sprint selected as the kind of session](/images/docs/sprints/portal-propose-sprint.png)
+
+Want to see it on screen first? This video tutorial shows how to propose a session in the portal.
+It uses a workshop as the example, and the steps are the same for a sprint: just choose
+**Sprint** instead.
+
+<iframe width="100%" height="440" src="https://www.youtube-nocookie.com/embed/qAFuOJ81wCY" title="PyLadiesCon Portal: Propose a Workshop or PyJam Performance" frameBorder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
+
+Once your project is accepted and scheduled, it will show up on the
+[Sprints page](https://2026.conference.pyladies.com/en/sprints/).
+
+After it appears on the schedule, you can still go back to the portal to make edits, for
+example if you made a typo or need to add more details about your project.
 
 ### What worked very well in the past?
 
@@ -86,7 +85,3 @@ tags to your issues.
 Recommended resources:
 - https://opensourceevents.github.io/
 - http://open-advice.org/
-
-
-
-

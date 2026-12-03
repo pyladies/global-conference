@@ -69,6 +69,8 @@ section: "volunteers"
 
 1. Sprint CfP
 2. Selection of Sprints
+3. Adding accepted sprints to the schedule, see
+   [Sprint Project Management](/docs/volunteers/sprints_scheduling)
 
 ## Processes
 
